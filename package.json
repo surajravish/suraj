@@ -1,0 +1,9 @@
+{
+  "name": "suraj-vercel-portfolio",
+  "version": "1.0.0",
+  "description": "Advanced animated portfolio deployed on Vercel with email contact API",
+  "main": "index.html",
+  "dependencies": {
+    "nodemailer": "^6.9.0"
+  }
+}
